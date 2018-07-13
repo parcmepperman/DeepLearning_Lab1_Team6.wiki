@@ -1,6 +1,6 @@
-## Retrieving the data and importing 
-## Writing the model to train and test data
-## Prediction based trial and error
+## Retrieving the data, importing, hypothesizing, and writing the model to train and test data...
+
+
 I found some BitCoin value data from YAHOO!Finance to run my linear regression model with, I prefer using financial data rather than scientific data for these types of experiments because it is usually fairly linear and easier to predict when training a model. This site in particular lets you download a neat package as far back as you want for free, which meant I had a nice chunk of data to start the project with... 
 Source: https://finance.yahoo.com/quote/BTC-USD/history?period1=1514786400&period2=1531458000&interval=1d&filter=history&frequency=1d
 
